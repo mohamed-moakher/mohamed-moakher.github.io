@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mohamed Moakher - Postdoctoral Researcher</title>
+    <link href="https://fonts.googleapis.com/css2?family=Spectral:ital,wght@0,400;0,500;0,600;0,700;1,400&family=IBM+Plex+Mono:wght@500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <nav>
+                <ul>
+                    <li><a href="https://www.math.univ-paris13.fr/~moakher/index.html">Home</a></li>
+                    <li><a href="https://www.math.univ-paris13.fr/~moakher/research.html">Research</a></li>
+                    <li><a href="https://www.math.univ-paris13.fr/~moakher/contact.html">Contact</a></li>
+                    <li><a href="https://www.math.univ-paris13.fr/~moakher/teaching.html">Teaching</a></li>
+                </ul>
+            </nav>
+        </header>
+
+        <main>
+            <div class="identity">
+                <div class="profile-picture">
+                    <img src="./Valee_loups.jpeg" alt="Mohamed Moakher">
+                </div>
+                <div>
+                    <h1>Mohamed Moakher</h1>
+                    <p class="subtitle">Research Associate</p>
+                </div>
+            </div>
+
+            <section id="about-me">
+                <h2>About Me</h2>
+                <p>I am currently a Research Associate at the <a href="https://sheffield.ac.uk">University of Sheffield</a> working with <a href="https://tberger.sites.sheffield.ac.uk">Tobias Berger</a>.</p>
+                <p>Previously, I was a Post-Doctoral Associate at the <a href="https://www.mathematics.pitt.edu/">University of Pittsburgh</a> working with <a href="https://sites.pitt.edu/~caw203/">Carl Wang-Erickson</a>. I completed my Ph.D. thesis titled "Diminution de niveau pour les formes de Hilbert et déterminants symplectiques" at the University of Paris 8 under the supervision of Professor <a href="https://www.math.univ-paris13.fr/~morra/">Stefano Morra</a>. Prior to that, I was a student at <a href="http://www.ens-lyon.fr/">Ens de Lyon</a>, and I attended Sorbonne Université's <a href="https://master-math-fonda.imj-prg.fr/">M2 in fundamental mathematics</a>.</p>
+                <p>I am originally from <span id="tunisia-link" class="toggle">Tunisia</span><img id="tunisia-photo" class="reveal-photo" src="./tunisia4.jpeg" alt="Tunisia" style="display: none;">, where I began my undergraduate studies at <a href="http://www.ipest.rnu.tn/">IPEST</a>.</p>
+            </section>
+
+            <section id="about-research">
+                <h2>About my research</h2>
+                <p>My research is in algebraic number theory, with a focus on congruences between automorphic forms and their connections with Galois representations. I also have many interests, including Iwasawa theory, p-adic Hodge theory, algebraic cycles and their relation to special values of L-functions. You can view my CV <a href="https://www.math.univ-paris13.fr/~moakher/CV.pdf" target="_blank">here</a>.</p>
+                <p> <br> <br> <br> <br> <br> <br> <br> <br> <br> <br> <br> <br> <br> </p> <p class="footnote"><a href="https://www.youtube.com/watch?v=B6zFXhA8BqI">The meaninglessness of numbers to me</a></p>
+            </section>
+        </main>
+    </div>
+
+
+    <script>
+    document.getElementById('tunisia-link').addEventListener('click', function() {
+        var photo = document.getElementById('tunisia-photo');
+        if (photo.style.display === 'none') {
+            photo.style.display = 'block';
+        } else {
+            photo.style.display = 'none';
+        }
+    });
+    </script>
+
+    <footer>
+        &copy; 2024 Mohamed Moakher
+    </footer>
+</body>
+</html>
